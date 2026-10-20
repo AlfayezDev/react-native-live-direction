@@ -39,3 +39,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# package build output and tarballs
+packages/*/android/build/
+packages/*/ios/build/
+*.tgz

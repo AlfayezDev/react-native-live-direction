@@ -1,0 +1,62 @@
+{
+  "name": "react-native-live-direction",
+  "version": "0.2.0",
+  "description": "Switch the native layout direction (RTL/LTR) at runtime \u2014 Yoga, native headers, modals and I18nManager \u2014 without restarting the app.",
+  "license": "MIT",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./auto": {
+      "types": "./src/auto.d.ts",
+      "default": "./src/auto.js"
+    },
+    "./metro": "./metro.js",
+    "./app.plugin": "./app.plugin.js",
+    "./package.json": "./package.json",
+    "./app.plugin.js": "./app.plugin.js",
+    "./metro.js": "./metro.js",
+    "./expo-router": {
+      "types": "./src/expo-router.d.ts",
+      "default": "./src/expo-router.js"
+    },
+    "./expo-router.js": "./src/expo-router.js"
+  },
+  "files": [
+    "src",
+    "android/src",
+    "android/build.gradle",
+    "ios",
+    "metro.js",
+    "app.plugin.js",
+    "expo-module.config.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "react-native",
+    "expo",
+    "rtl",
+    "ltr",
+    "i18n",
+    "arabic",
+    "layout-direction",
+    "i18nmanager"
+  ],
+  "peerDependencies": {
+    "expo": ">=52",
+    "react-native": ">=0.80",
+    "expo-router": ">=57.0.28"
+  },
+  "scripts": {
+    "lint": "echo \"no lint configured\""
+  },
+  "peerDependenciesMeta": {
+    "expo-router": {
+      "optional": true
+    }
+  }
+}

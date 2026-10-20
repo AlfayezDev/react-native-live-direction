@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["LiveDirectionModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.livedirection.LiveDirectionModule"]
+  }
+}
