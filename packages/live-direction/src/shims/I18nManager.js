@@ -100,5 +100,14 @@ const I18nManager = {
   },
 };
 
+// Worklets freeze configurable props of captured objects in dev; keep these live.
+['isRTL', 'doLeftAndRightSwapInRTL'].forEach((key) => {
+  Object.defineProperty(I18nManager, key, {
+    enumerable: true,
+    configurable: false,
+    get: () => constants()[key],
+  });
+});
+
 module.exports = I18nManager;
-module.exports.default = I18nManager;
+Object.defineProperty(module.exports, 'default', { value: I18nManager });

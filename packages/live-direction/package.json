@@ -1,6 +1,6 @@
 {
   "name": "react-native-live-direction",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "Switch the native layout direction (RTL/LTR) at runtime \u2014 Yoga, native headers, modals and I18nManager \u2014 without restarting the app.",
   "license": "MIT",
   "main": "src/index.js",

@@ -26,8 +26,9 @@ if (typeof I18nManager.subscribe !== 'function') {
     get: () => currentDirection === 'rtl',
   });
 
+  const getConstants = I18nManager.getConstants.bind(I18nManager);
   I18nManager.getConstants = () => ({
-    ...I18nManager.getConstants(),
+    ...getConstants(),
     isRTL: currentDirection === 'rtl',
   });
 
