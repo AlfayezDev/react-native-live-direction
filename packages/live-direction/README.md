@@ -113,10 +113,13 @@ at import time (React Native's `Modal` is the notable one).
 
 | package | react-native | expo |
 |---|---|---|
+| 0.2.x | 0.80 – 0.89 | SDK 52 – 59 |
 | 0.1.x | 0.80 – 0.88 | SDK 52+ |
+
+`0.2.2` binds the original `I18nManager.getConstants` in `react-native-live-direction/auto` (preventing recursion on repeated calls) and defines non-configurable `isRTL` / `doLeftAndRightSwapInRTL` getters in the `I18nManager` shim so `react-native-worklets` dev freezing keeps direction reads live.
 
 The Metro wrapper resolves React Native's internal module paths at config time and
 throws a clear error if they are missing, so an unsupported version fails loudly
-instead of silently doing nothing.
+instead of silently doing nothing. On [`expo-svelte`](https://github.com/AlfayezDev/svelte-native), `react-native-live-direction` is included and wired automatically through `direction`, `getDirection()`, `setDirection()`, and `addDirectionListener()`.
 
 MIT.
